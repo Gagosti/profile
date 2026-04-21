@@ -58,11 +58,15 @@ a:hover {
 .social_media {
   list-style: none;
   padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 .social_media li {
-  display: inline;
-  margin: 0 10px;
+  display: inline-flex;
 }
 
 .social_icon {
